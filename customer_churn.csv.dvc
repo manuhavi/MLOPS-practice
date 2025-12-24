@@ -1,0 +1,5 @@
+outs:
+- md5: 4bb0c7af8b0e0ed702808e2b23420e19
+  size: 515
+  hash: md5
+  path: customer_churn.csv
